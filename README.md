@@ -1,6 +1,6 @@
 # Playwright-тесты Food.ru
 
-Проект проверяет существующий сайт [Food.ru](https://food.ru/). Используются ECMAScript Modules (ESM): в package.json задано "type": "module", JavaScript-файлы используют import.
+Проект проверяет существующий сайт [Food.ru](https://food.ru/).
 
 ## Полное описание тестового сценария
 
@@ -25,6 +25,6 @@
 
 Выполнить npm ci, затем npx playwright install chromium и npm test.
 
-После успешного прогона снимок страницы сохраняется в test-results/food-ru-recipe.png.
+Скриншот успешного запуска находятся в screenshots_of_work. Скриншоты загруженных тестами страниц сохраняются в test-results. После успешного прогона снимок страницы сохраняется в test-results/food-ru-recipe.png.
 
 ![Страница рецепта Food.ru](test-results/food-ru-recipe.png)
